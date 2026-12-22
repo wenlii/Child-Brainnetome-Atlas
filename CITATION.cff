@@ -1,0 +1,87 @@
+cff-version: 1.2.0
+type: dataset
+title: "Child Brainnetome Atlas (CHILD_BN)"
+message: "If you use these atlas files, please cite the original paper by Li et al. (2023)."
+# Atlas attribution follows the author list of the original publication.
+authors:
+  - family-names: "Li"
+    given-names: "Wen"
+  - family-names: "Fan"
+    given-names: "Lingzhong"
+  - family-names: "Shi"
+    given-names: "Weiyang"
+  - family-names: "Lu"
+    given-names: "Yuheng"
+  - family-names: "Li"
+    given-names: "Jin"
+  - family-names: "Luo"
+    given-names: "Na"
+  - family-names: "Wang"
+    given-names: "Haiyan"
+  - family-names: "Chu"
+    given-names: "Congying"
+  - family-names: "Ma"
+    given-names: "Liang"
+  - family-names: "Song"
+    given-names: "Ming"
+  - family-names: "Li"
+    given-names: "Kaixin"
+  - family-names: "Cheng"
+    given-names: "Luqi"
+  - family-names: "Cao"
+    given-names: "Long"
+  - family-names: "Jiang"
+    given-names: "Tianzi"
+version: "1.0.0"
+url: "https://github.com/wenlii/Child-Brainnetome-Atlas"
+repository-code: "https://github.com/wenlii/Child-Brainnetome-Atlas"
+keywords:
+  - child brain atlas
+  - pediatric brain atlas
+  - Brainnetome Atlas
+  - preadolescence
+  - brain development
+  - anatomical connectivity
+  - brain parcellation
+  - NIfTI
+  - GIFTI
+preferred-citation:
+  type: article
+  title: "Brainnetome atlas of preadolescent children based on anatomical connectivity profiles"
+  authors:
+    - family-names: "Li"
+      given-names: "Wen"
+    - family-names: "Fan"
+      given-names: "Lingzhong"
+    - family-names: "Shi"
+      given-names: "Weiyang"
+    - family-names: "Lu"
+      given-names: "Yuheng"
+    - family-names: "Li"
+      given-names: "Jin"
+    - family-names: "Luo"
+      given-names: "Na"
+    - family-names: "Wang"
+      given-names: "Haiyan"
+    - family-names: "Chu"
+      given-names: "Congying"
+    - family-names: "Ma"
+      given-names: "Liang"
+    - family-names: "Song"
+      given-names: "Ming"
+    - family-names: "Li"
+      given-names: "Kaixin"
+    - family-names: "Cheng"
+      given-names: "Luqi"
+    - family-names: "Cao"
+      given-names: "Long"
+    - family-names: "Jiang"
+      given-names: "Tianzi"
+  journal: "Cerebral Cortex"
+  year: 2023
+  volume: 33
+  issue: 9
+  start: 5264
+  end: 5275
+  doi: "10.1093/cercor/bhac415"
+  url: "https://doi.org/10.1093/cercor/bhac415"
